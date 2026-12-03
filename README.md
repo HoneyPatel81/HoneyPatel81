@@ -1,16 +1,72 @@
-![logo](https://github.com/HoneyPatel81/HoneyPatel81/blob/main/github%20banner.png)
-<h1 align="center">Hi 👋, I'm Honey Patel</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# Hi, I'm Honey Patel! 👋
 
-![image](https://github.com/HoneyPatel81/HoneyPatel81/assets/119737940/6291f466-2393-4005-99c4-34f1343ea54a)
-- 📫 How to reach me **ph904563@gmail.com**
+### Software Engineer | .NET Developer | Angular | SQL Server | Exploring AI
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/honey-patel-761723245?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/honey-patel-761723245?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" height="30" width="40" /></a>
-<a href="https://instagram.com/honey_0__08" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="honey_0__08" height="30" width="40" /></a>
-</p>
+I'm a Software Engineer passionate about building scalable web applications, REST APIs, and practical software solutions.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+I enjoy solving real-world development problems and continuously learning modern technologies, including AI-powered application development.
 
+### 🚀 About Me
+
+- 💻 Software Engineer with experience in .NET, C#, Angular and SQL Server.
+- 🔧 Experienced in REST APIs, backend development and database operations.
+- 🗄️ Interested in clean architecture, performance optimization and scalable applications.
+- 🤖 Currently exploring Python, Generative AI, LLMs and AI integration.
+- ☁️ Learning AWS and cloud application development.
+- 🎯 Interested in international freelance projects and challenging software engineering opportunities.
+
+### 🛠️ Technical Skills
+
+**Languages**
+- C#
+- Java
+- Python (Learning)
+- JavaScript
+- TypeScript
+- SQL
+
+**Backend Development**
+- .NET / ASP.NET Core
+- Web API
+- Entity Framework / Dapper
+- REST API Integration
+
+**Frontend Development**
+- Angular
+- HTML5
+- CSS3
+- Bootstrap
+
+**Database**
+- Microsoft SQL Server
+- Stored Procedures
+- Query Optimization
+
+**Tools & Platforms**
+- Visual Studio
+- VS Code
+- Git & GitHub
+- Postman
+- Swagger
+- Jira
+
+**Currently Exploring**
+- Generative AI
+- Large Language Models (LLMs)
+- Claude API
+- Prompt Engineering
+- AWS
+
+### 📌 Featured Projects
+
+Check out my pinned repositories below for practical projects, source code, technical documentation and demonstrations.
+
+### 📫 Connect With Me
+
+- LinkedIn:https://www.linkedin.com/in/honeypatel81/
+- Email: ph904563@gmail.com
+- GitHub: https://github.com/HoneyPatel81/HoneyPatel81
+
+---
+
+⭐ Always learning, building and improving!
